@@ -6,9 +6,19 @@
 from models.tts.maskgct.g2p.g2p import cleaners
 from tokenizers import Tokenizer
 from models.tts.maskgct.g2p.g2p.text_tokenizers import TextTokenizer
-import LangSegment
 import json
 import re
+from importlib import util
+
+
+def _load_langsegment_module():
+    spec = util.find_spec("LangSegment.LangSegment")
+    if spec is None or spec.loader is None:
+        raise ImportError("LangSegment.LangSegment is not available")
+
+    module = util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
 
 
 class PhonemeBpeTokenizer:
@@ -29,7 +39,6 @@ class PhonemeBpeTokenizer:
             json_data = f.read()
         data = json.loads(json_data)
         self.vocab = data["vocab"]
-        LangSegment.setfilters(["en", "zh", "ja", "ko", "fr", "de"])
 
     def int_text_tokenizers(self):
         for key, value in self.lang2backend.items():
@@ -40,7 +49,9 @@ class PhonemeBpeTokenizer:
         # 1. convert text to phoneme
         phonemes = []
         if language == "auto":
-            seglist = LangSegment.getTexts(text)
+            langsegment = _load_langsegment_module()
+            langsegment.setfilters(["en", "zh", "ja", "ko", "fr", "de"])
+            seglist = langsegment.getTexts(text)
             tmp_ph = []
             for seg in seglist:
                 tmp_ph.append(

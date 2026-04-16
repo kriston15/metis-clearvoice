@@ -21,6 +21,19 @@ from huggingface_hub import hf_hub_download, snapshot_download
 import langid
 
 
+def _resolve_or_download_ckpt(local_path, repo_id, allow_patterns, local_dir):
+    if os.path.exists(local_path):
+        return local_path
+
+    ckpt_dir = snapshot_download(
+        repo_id=repo_id,
+        repo_type="model",
+        local_dir=local_dir,
+        allow_patterns=allow_patterns,
+    )
+    return os.path.join(ckpt_dir, local_path.replace("./models/tts/metis/ckpt/", ""))
+
+
 def build_metis_stage1(cfg, device, ft_type=None):
     if ft_type == "l2s" or (
         hasattr(cfg, "use_zero_gate_adapter") and not cfg.use_zero_gate_adapter
@@ -294,23 +307,17 @@ class Metis:
         s2a_model_full = build_s2a_model(self.cfg.model.s2a_model.s2a_full, self.device)
 
         # download s2a model
-        s2a_1layer_dir = snapshot_download(
+        s2a_1layer_ckpt = _resolve_or_download_ckpt(
+            "./models/tts/metis/ckpt/s2a_model/s2a_model_1layer/model.safetensors",
             repo_id="amphion/MaskGCT",
-            repo_type="model",
-            local_dir="./models/tts/metis/ckpt",
             allow_patterns=["s2a_model/s2a_model_1layer/model.safetensors"],
-        )
-        s2a_full_dir = snapshot_download(
-            repo_id="amphion/MaskGCT",
-            repo_type="model",
             local_dir="./models/tts/metis/ckpt",
+        )
+        s2a_full_ckpt = _resolve_or_download_ckpt(
+            "./models/tts/metis/ckpt/s2a_model/s2a_model_full/model.safetensors",
+            repo_id="amphion/MaskGCT",
             allow_patterns=["s2a_model/s2a_model_full/model.safetensors"],
-        )
-        s2a_1layer_ckpt = os.path.join(
-            s2a_1layer_dir, "s2a_model/s2a_model_1layer/model.safetensors"
-        )
-        s2a_full_ckpt = os.path.join(
-            s2a_full_dir, "s2a_model/s2a_model_full/model.safetensors"
+            local_dir="./models/tts/metis/ckpt",
         )
 
         # load s2a model

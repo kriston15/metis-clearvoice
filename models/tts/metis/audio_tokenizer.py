@@ -22,6 +22,24 @@ from models.tts.maskgct.maskgct_utils import (
 from huggingface_hub import hf_hub_download, snapshot_download
 
 
+def _load_safetensor_state_dict(model, checkpoint_path, strict=True):
+    state_dict = safetensors.torch.load_file(checkpoint_path)
+    model.load_state_dict(state_dict, strict=strict)
+
+
+def _resolve_or_download_ckpt(local_path, repo_id, allow_patterns, local_dir):
+    if os.path.exists(local_path):
+        return local_path
+
+    ckpt_dir = snapshot_download(
+        repo_id=repo_id,
+        repo_type="model",
+        local_dir=local_dir,
+        allow_patterns=allow_patterns,
+    )
+    return os.path.join(ckpt_dir, local_path.replace("./models/tts/metis/ckpt/", ""))
+
+
 class AudioTokenizer:
     def __init__(self, cfg, device):
 
@@ -42,16 +60,13 @@ class AudioTokenizer:
         )
 
         # load semantic codec
-        semantic_code_dir = snapshot_download(
+        semantic_code_ckpt = _resolve_or_download_ckpt(
+            "./models/tts/metis/ckpt/semantic_codec/model.safetensors",
             repo_id="amphion/MaskGCT",
-            repo_type="model",
-            local_dir="./models/tts/metis/ckpt",
             allow_patterns=["semantic_codec/model.safetensors"],
+            local_dir="./models/tts/metis/ckpt",
         )
-        semantic_code_ckpt = os.path.join(
-            semantic_code_dir, "semantic_codec/model.safetensors"
-        )
-        safetensors.torch.load_model(self.semantic_codec, semantic_code_ckpt)
+        _load_safetensor_state_dict(self.semantic_codec, semantic_code_ckpt)
 
         # build acoustic codec
         self.codec_encoder, self.codec_decoder = build_acoustic_codec(
@@ -59,30 +74,24 @@ class AudioTokenizer:
         )
 
         # download acoustic codec ckpt
-        acoustic_code_dir = snapshot_download(
+        codec_encoder_ckpt = _resolve_or_download_ckpt(
+            "./models/tts/metis/ckpt/acoustic_codec/model.safetensors",
             repo_id="amphion/MaskGCT",
-            repo_type="model",
-            local_dir="./models/tts/metis/ckpt",
             allow_patterns=["acoustic_codec/model.safetensors"],
-        )
-        codec_encoder_ckpt = os.path.join(
-            acoustic_code_dir, "acoustic_codec/model.safetensors"
+            local_dir="./models/tts/metis/ckpt",
         )
 
         # download acoustic codec ckpt
-        codec_decoder_ckpt = snapshot_download(
+        codec_decoder_ckpt = _resolve_or_download_ckpt(
+            "./models/tts/metis/ckpt/acoustic_codec/model_1.safetensors",
             repo_id="amphion/MaskGCT",
-            repo_type="model",
-            local_dir="./models/tts/metis/ckpt",
             allow_patterns=["acoustic_codec/model_1.safetensors"],
-        )
-        codec_decoder_ckpt = os.path.join(
-            codec_decoder_ckpt, "acoustic_codec/model_1.safetensors"
+            local_dir="./models/tts/metis/ckpt",
         )
 
         # load acoustic codec
-        safetensors.torch.load_model(self.codec_encoder, codec_encoder_ckpt)
-        safetensors.torch.load_model(self.codec_decoder, codec_decoder_ckpt)
+        _load_safetensor_state_dict(self.codec_encoder, codec_encoder_ckpt)
+        _load_safetensor_state_dict(self.codec_decoder, codec_decoder_ckpt)
 
     def __call__(
         self,
