@@ -1,0 +1,189 @@
+{
+  "model": "metis",
+  "num_files": 20,
+  "total_audio_seconds": 233.94000000000003,
+  "total_processing_seconds": 299.39707343,
+  "rtf": 1.2798028273488926,
+  "files": [
+    {
+      "file": "00000.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00000.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00000.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 33.82782981699995,
+      "rtf": 3.3827829816999953,
+      "skipped": false
+    },
+    {
+      "file": "00001.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00001.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00001.wav",
+      "audio_seconds": 17.98,
+      "processing_seconds": 22.381330263999985,
+      "rtf": 1.2447903372636253,
+      "skipped": false
+    },
+    {
+      "file": "00002.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00002.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00002.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.712904244000015,
+      "rtf": 1.1712904244000015,
+      "skipped": false
+    },
+    {
+      "file": "00003.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00003.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00003.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.778226947000007,
+      "rtf": 1.1778226947000008,
+      "skipped": false
+    },
+    {
+      "file": "00004.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00004.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00004.wav",
+      "audio_seconds": 14.36,
+      "processing_seconds": 16.79150246200004,
+      "rtf": 1.1693246839832898,
+      "skipped": false
+    },
+    {
+      "file": "00005.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00005.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00005.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.854702599000007,
+      "rtf": 1.1854702599000007,
+      "skipped": false
+    },
+    {
+      "file": "00006.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00006.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00006.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.746726435000028,
+      "rtf": 1.1746726435000028,
+      "skipped": false
+    },
+    {
+      "file": "00007.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00007.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00007.wav",
+      "audio_seconds": 12.56,
+      "processing_seconds": 12.981262497999978,
+      "rtf": 1.033540007802546,
+      "skipped": false
+    },
+    {
+      "file": "00008.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00008.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00008.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.8009619689999,
+      "rtf": 1.18009619689999,
+      "skipped": false
+    },
+    {
+      "file": "00009.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00009.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00009.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.81080746400005,
+      "rtf": 1.181080746400005,
+      "skipped": false
+    },
+    {
+      "file": "00010.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00010.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00010.wav",
+      "audio_seconds": 16.52,
+      "processing_seconds": 20.541987842000026,
+      "rtf": 1.2434617337772413,
+      "skipped": false
+    },
+    {
+      "file": "00011.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00011.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00011.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.836241498999925,
+      "rtf": 1.1836241498999924,
+      "skipped": false
+    },
+    {
+      "file": "00012.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00012.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00012.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.863622830000054,
+      "rtf": 1.1863622830000053,
+      "skipped": false
+    },
+    {
+      "file": "00013.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00013.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00013.wav",
+      "audio_seconds": 13.7,
+      "processing_seconds": 16.450123544000007,
+      "rtf": 1.2007389448175187,
+      "skipped": false
+    },
+    {
+      "file": "00014.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00014.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00014.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.881569234999915,
+      "rtf": 1.1881569234999916,
+      "skipped": false
+    },
+    {
+      "file": "00015.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00015.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00015.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.911892236999961,
+      "rtf": 1.1911892236999961,
+      "skipped": false
+    },
+    {
+      "file": "00016.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00016.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00016.wav",
+      "audio_seconds": 13.86,
+      "processing_seconds": 16.59929321000004,
+      "rtf": 1.197640202741706,
+      "skipped": false
+    },
+    {
+      "file": "00017.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00017.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00017.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.901153022000017,
+      "rtf": 1.1901153022000017,
+      "skipped": false
+    },
+    {
+      "file": "00018.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00018.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00018.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 11.891705233000039,
+      "rtf": 1.1891705233000038,
+      "skipped": false
+    },
+    {
+      "file": "00019.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00019.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/metis/00019.wav",
+      "audio_seconds": 14.96,
+      "processing_seconds": 17.83323007900003,
+      "rtf": 1.192060834157756,
+      "skipped": false
+    }
+  ]
+}

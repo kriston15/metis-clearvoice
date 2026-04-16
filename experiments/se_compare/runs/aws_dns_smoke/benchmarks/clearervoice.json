@@ -1,0 +1,189 @@
+{
+  "model": "clearervoice",
+  "num_files": 20,
+  "total_audio_seconds": 233.94000000000003,
+  "total_processing_seconds": 72.7763850389997,
+  "rtf": 0.311089959130545,
+  "files": [
+    {
+      "file": "00000.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00000.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00000.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 3.778168962999871,
+      "rtf": 0.3778168962999871,
+      "skipped": false
+    },
+    {
+      "file": "00001.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00001.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00001.wav",
+      "audio_seconds": 17.98,
+      "processing_seconds": 6.404507591000083,
+      "rtf": 0.35620175700779105,
+      "skipped": false
+    },
+    {
+      "file": "00002.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00002.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00002.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.749621255999955,
+      "rtf": 0.2749621255999955,
+      "skipped": false
+    },
+    {
+      "file": "00003.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00003.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00003.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.7597161510000205,
+      "rtf": 0.27597161510000207,
+      "skipped": false
+    },
+    {
+      "file": "00004.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00004.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00004.wav",
+      "audio_seconds": 14.36,
+      "processing_seconds": 4.824361980000049,
+      "rtf": 0.33595835515320677,
+      "skipped": false
+    },
+    {
+      "file": "00005.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00005.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00005.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.758594852999977,
+      "rtf": 0.2758594852999977,
+      "skipped": false
+    },
+    {
+      "file": "00006.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00006.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00006.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.7667718400000467,
+      "rtf": 0.2766771840000047,
+      "skipped": false
+    },
+    {
+      "file": "00007.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00007.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00007.wav",
+      "audio_seconds": 12.56,
+      "processing_seconds": 4.276891812000031,
+      "rtf": 0.3405168640127413,
+      "skipped": false
+    },
+    {
+      "file": "00008.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00008.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00008.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.774004765999962,
+      "rtf": 0.27740047659999617,
+      "skipped": false
+    },
+    {
+      "file": "00009.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00009.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00009.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.7756195889999162,
+      "rtf": 0.27756195889999163,
+      "skipped": false
+    },
+    {
+      "file": "00010.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00010.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00010.wav",
+      "audio_seconds": 16.52,
+      "processing_seconds": 5.639472618999889,
+      "rtf": 0.34137243456415794,
+      "skipped": false
+    },
+    {
+      "file": "00011.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00011.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00011.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.780589837999969,
+      "rtf": 0.2780589837999969,
+      "skipped": false
+    },
+    {
+      "file": "00012.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00012.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00012.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.787989001999904,
+      "rtf": 0.2787989001999904,
+      "skipped": false
+    },
+    {
+      "file": "00013.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00013.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00013.wav",
+      "audio_seconds": 13.7,
+      "processing_seconds": 4.6710059199999705,
+      "rtf": 0.34094933722627524,
+      "skipped": false
+    },
+    {
+      "file": "00014.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00014.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00014.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.78826795100008,
+      "rtf": 0.27882679510000796,
+      "skipped": false
+    },
+    {
+      "file": "00015.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00015.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00015.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.7970474209998883,
+      "rtf": 0.27970474209998886,
+      "skipped": false
+    },
+    {
+      "file": "00016.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00016.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00016.wav",
+      "audio_seconds": 13.86,
+      "processing_seconds": 4.737259233000032,
+      "rtf": 0.34179359545454774,
+      "skipped": false
+    },
+    {
+      "file": "00017.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00017.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00017.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.8099771220001912,
+      "rtf": 0.2809977122000191,
+      "skipped": false
+    },
+    {
+      "file": "00018.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00018.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00018.wav",
+      "audio_seconds": 10.0,
+      "processing_seconds": 2.794947887000035,
+      "rtf": 0.2794947887000035,
+      "skipped": false
+    },
+    {
+      "file": "00019.wav",
+      "input": "experiments/se_compare/runs/aws_dns_smoke/data/noisy/00019.wav",
+      "output": "experiments/se_compare/runs/aws_dns_smoke/outputs/clearervoice/00019.wav",
+      "audio_seconds": 14.96,
+      "processing_seconds": 5.101569244999837,
+      "rtf": 0.3410139869652297,
+      "skipped": false
+    }
+  ]
+}
